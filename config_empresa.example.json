@@ -1,0 +1,15 @@
+{
+    "cnpj": "11222333000181",
+    "nome_empresa": "Empresa Exemplo LTDA",
+    "conta": "1234567",
+    "conta_dv": "9",
+    "rua": "Rua Exemplo",
+    "numero": "100",
+    "complemento": "Sala 1",
+    "cidade": "Sao Paulo",
+    "cep": "01310100",
+    "uf": "SP",
+    "tipo_servico": "20",
+    "codigo_convenio": "001",
+    "sequencial_arquivo": 1
+}

@@ -1,0 +1,41 @@
+# Segredos e certificados
+.env*
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+credenciais.json
+
+# Configuracao real da empresa (use config_empresa.example.json como modelo)
+config_empresa.json
+
+# Dados reais: planilhas, remessas, retornos, bancos
+*.xlsx
+*.xls
+*.csv
+*.xml
+*.rem
+*.ret
+*.db
+*.sqlite
+
+# Logs e historico de envios (contem nomes e chaves Pix de terceiros)
+*.log
+*.jsonl
+
+# Saida de build e entregas
+entrega/
+dist/
+build/
+GeradorPixInter.spec
+*.exe
+*.zip
+
+# Python / ambientes
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
+
